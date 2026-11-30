@@ -824,8 +824,15 @@
    ],
    "three_way": false,
    "logged_at": "2026-11-27T02:47:04.919003+00:00",
-   "result": null,
-   "profit": null
+   "result": "win",
+   "profit": 8.33,
+   "close": {
+    "fair": 0.6169,
+    "odds": -165,
+    "point": null
+   },
+   "clv": 0.131,
+   "final_score": "New England Patriots 35, Los Angeles Chargers 10"
   },
   {
    "id": "b23cbb8c5378e792e7ac624fec34b7f5|h2h|away",
@@ -856,8 +863,15 @@
    ],
    "three_way": false,
    "logged_at": "2026-11-28T02:37:35.538153+00:00",
-   "result": null,
-   "profit": null
+   "result": "loss",
+   "profit": -10,
+   "close": {
+    "fair": 0.3227,
+    "odds": 205,
+    "point": null
+   },
+   "clv": 0.081,
+   "final_score": "San Jose Sharks 3, Colorado Avalanche 6"
   }
  ]
 }
