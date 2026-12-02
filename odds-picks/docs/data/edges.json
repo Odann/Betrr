@@ -1,37 +1,37 @@
 {
- "generated_at": "2026-12-01T09:21:38.143378+00:00",
+ "generated_at": "2026-12-02T16:03:28.548764+00:00",
  "arbs": [],
  "middles": [
   {
-   "event_id": "9a5909940102f54ed4492ad19236373b",
+   "event_id": "660e53501179ad96e6e960f9b259529e",
    "sport": "basketball_nba",
-   "home_team": "Atlanta Hawks",
-   "away_team": "Philadelphia 76ers",
-   "start_time_utc": "2026-12-05T00:10:00+00:00",
+   "home_team": "Detroit Pistons",
+   "away_team": "Boston Celtics",
+   "start_time_utc": "2026-12-06T00:40:00+00:00",
    "kind": "middle",
    "market": "totals",
    "window": [
-    228.0,
-    230.5
+    206.5,
+    208.5
    ],
-   "if_hits": 184.37,
+   "if_hits": 181.82,
    "if_misses": -9.09,
    "land_chance": 0.06,
-   "ev": 2.52,
+   "ev": 2.36,
    "total_stake": 200,
    "legs": [
     {
-     "book": "LowVig.ag",
-     "label": "Over 228",
-     "price": -107,
-     "point": 228.0,
+     "book": "BetRivers",
+     "label": "Over 206.5",
+     "price": -110,
+     "point": 206.5,
      "stake": 100
     },
     {
-     "book": "FanDuel",
-     "label": "Under 230.5",
+     "book": "DraftKings",
+     "label": "Under 208.5",
      "price": -110,
-     "point": 230.5,
+     "point": 208.5,
      "stake": 100
     }
    ]
@@ -45,20 +45,20 @@
    "kind": "middle",
    "market": "totals",
    "window": [
-    223.5,
+    224.5,
     226.5
    ],
    "if_hits": 180.19,
    "if_misses": -10.71,
-   "land_chance": 0.09,
-   "ev": 6.47,
+   "land_chance": 0.06,
+   "ev": 0.74,
    "total_stake": 200,
    "legs": [
     {
      "book": "DraftKings",
-     "label": "Over 223.5",
+     "label": "Over 224.5",
      "price": -112,
-     "point": 223.5,
+     "point": 224.5,
      "stake": 100
     },
     {
