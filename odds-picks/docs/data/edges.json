@@ -1,74 +1,34 @@
 {
- "generated_at": "2026-12-02T16:03:28.548764+00:00",
- "arbs": [],
- "middles": [
+ "generated_at": "2026-12-03T20:31:33.726245+00:00",
+ "arbs": [
   {
-   "event_id": "660e53501179ad96e6e960f9b259529e",
-   "sport": "basketball_nba",
-   "home_team": "Detroit Pistons",
-   "away_team": "Boston Celtics",
-   "start_time_utc": "2026-12-06T00:40:00+00:00",
-   "kind": "middle",
-   "market": "totals",
-   "window": [
-    206.5,
-    208.5
-   ],
-   "if_hits": 181.82,
-   "if_misses": -9.09,
-   "land_chance": 0.06,
-   "ev": 2.36,
-   "total_stake": 200,
-   "legs": [
-    {
-     "book": "BetRivers",
-     "label": "Over 206.5",
-     "price": -110,
-     "point": 206.5,
-     "stake": 100
-    },
-    {
-     "book": "DraftKings",
-     "label": "Under 208.5",
-     "price": -110,
-     "point": 208.5,
-     "stake": 100
-    }
-   ]
-  },
-  {
-   "event_id": "c831f17ecf92e2899770e70dd077daad",
-   "sport": "basketball_nba",
-   "home_team": "Portland Trail Blazers",
-   "away_team": "Memphis Grizzlies",
-   "start_time_utc": "2026-12-06T03:10:00+00:00",
-   "kind": "middle",
-   "market": "totals",
-   "window": [
-    224.5,
-    226.5
-   ],
-   "if_hits": 180.19,
-   "if_misses": -10.71,
-   "land_chance": 0.06,
-   "ev": 0.74,
+   "event_id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+   "sport": "americanfootball_nfl",
+   "home_team": "Seattle Seahawks",
+   "away_team": "New York Giants",
+   "start_time_utc": "2026-12-13T21:25:00+00:00",
+   "kind": "arb",
+   "market": "spreads",
+   "line": -7.0,
+   "profit_pct": 0.0046,
    "total_stake": 200,
    "legs": [
     {
      "book": "DraftKings",
-     "label": "Over 224.5",
-     "price": -112,
-     "point": 224.5,
-     "stake": 100
+     "label": "New York Giants +7",
+     "price": -108,
+     "point": 7.0,
+     "stake": 104.32
     },
     {
-     "book": "FanDuel",
-     "label": "Under 226.5",
-     "price": -110,
-     "point": 226.5,
-     "stake": 100
+     "book": "LowVig.ag",
+     "label": "Seattle Seahawks -7",
+     "price": 110,
+     "point": -7.0,
+     "stake": 95.68
     }
    ]
   }
- ]
+ ],
+ "middles": []
 }
