@@ -904,6 +904,38 @@
    "logged_at": "2026-12-03T20:31:33.726245+00:00",
    "result": null,
    "profit": null
+  },
+  {
+   "id": "1b08f39f06abe1bee984e48e7724214d|spreads|home",
+   "event_id": "1b08f39f06abe1bee984e48e7724214d",
+   "sport": "icehockey_nhl",
+   "market": "spreads",
+   "market_label": "Spread",
+   "side": "home",
+   "point": 1.5,
+   "pick": "Vancouver Canucks +1.5",
+   "home_team": "Vancouver Canucks",
+   "away_team": "Dallas Stars",
+   "start_time_utc": "2026-12-06T03:10:00+00:00",
+   "odds": 136,
+   "sportsbook": "DraftKings",
+   "fair_win_prob": 0.44,
+   "expected_value": 0.0385,
+   "kelly": 0.0071,
+   "books": 5,
+   "line_movement": null,
+   "confidence": 44,
+   "rating": "Low",
+   "reasons": [
+    {
+     "type": "value",
+     "text": "3.9% better than the market's fair price"
+    }
+   ],
+   "three_way": false,
+   "logged_at": "2026-12-05T02:24:21.349105+00:00",
+   "result": null,
+   "profit": null
   }
  ]
 }

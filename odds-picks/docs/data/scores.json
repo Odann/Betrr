@@ -1,181 +1,5 @@
 {
  "finals": {
-  "371ac1fb21cf79abfd94499c6ee92b90": {
-   "sport": "icehockey_nhl",
-   "home_team": "Montr\u00e9al Canadiens",
-   "away_team": "Winnipeg Jets",
-   "home_score": 4.0,
-   "away_score": 5.0,
-   "start_time_utc": "2026-11-04T00:08:17Z"
-  },
-  "b84cb3612b5d88f48e5ce81a79b84b96": {
-   "sport": "icehockey_nhl",
-   "home_team": "Washington Capitals",
-   "away_team": "Dallas Stars",
-   "home_score": 5.0,
-   "away_score": 6.0,
-   "start_time_utc": "2026-11-04T00:08:21Z"
-  },
-  "6b7950389856112c2b25d0aa1c7cc072": {
-   "sport": "icehockey_nhl",
-   "home_team": "Philadelphia Flyers",
-   "away_team": "Minnesota Wild",
-   "home_score": 2.0,
-   "away_score": 4.0,
-   "start_time_utc": "2026-11-04T00:08:50Z"
-  },
-  "13ced29ffb36afa9ac1436ef60bda139": {
-   "sport": "icehockey_nhl",
-   "home_team": "Columbus Blue Jackets",
-   "away_team": "Colorado Avalanche",
-   "home_score": 7.0,
-   "away_score": 2.0,
-   "start_time_utc": "2026-11-04T00:09:00Z"
-  },
-  "b21dae70cc11cc09837d7f99f1933197": {
-   "sport": "icehockey_nhl",
-   "home_team": "New York Rangers",
-   "away_team": "St Louis Blues",
-   "home_score": 3.0,
-   "away_score": 1.0,
-   "start_time_utc": "2026-11-04T00:09:03Z"
-  },
-  "ed17e925b2de887dcf682915348560d5": {
-   "sport": "icehockey_nhl",
-   "home_team": "Pittsburgh Penguins",
-   "away_team": "Vegas Golden Knights",
-   "home_score": 2.0,
-   "away_score": 3.0,
-   "start_time_utc": "2026-11-04T00:09:10Z"
-  },
-  "f84f85e8c5fdd0a70594563b0041d706": {
-   "sport": "icehockey_nhl",
-   "home_team": "Tampa Bay Lightning",
-   "away_team": "Detroit Red Wings",
-   "home_score": 4.0,
-   "away_score": 2.0,
-   "start_time_utc": "2026-11-04T00:09:23Z"
-  },
-  "ec0cd2ebb977023698a5f16ca4de0e6c": {
-   "sport": "icehockey_nhl",
-   "home_team": "Toronto Maple Leafs",
-   "away_team": "Utah Mammoth",
-   "home_score": 2.0,
-   "away_score": 3.0,
-   "start_time_utc": "2026-11-04T00:09:36Z"
-  },
-  "71d674d1a6ac60893018bd115d42d624": {
-   "sport": "icehockey_nhl",
-   "home_team": "New Jersey Devils",
-   "away_team": "Edmonton Oilers",
-   "home_score": 4.0,
-   "away_score": 3.0,
-   "start_time_utc": "2026-11-04T00:38:58Z"
-  },
-  "f5dd1d8198a0f9c5cc65fe744ef3b1c8": {
-   "sport": "icehockey_nhl",
-   "home_team": "Nashville Predators",
-   "away_team": "Carolina Hurricanes",
-   "home_score": 4.0,
-   "away_score": 1.0,
-   "start_time_utc": "2026-11-04T01:11:37Z"
-  },
-  "8fe6b339f282707173f0bcff36f112e8": {
-   "sport": "icehockey_nhl",
-   "home_team": "Vancouver Canucks",
-   "away_team": "Anaheim Ducks",
-   "home_score": 4.0,
-   "away_score": 5.0,
-   "start_time_utc": "2026-11-04T02:10:12Z"
-  },
-  "05200821a78e4f6db8131cff1652550f": {
-   "sport": "basketball_nba",
-   "home_team": "Washington Wizards",
-   "away_team": "Atlanta Hawks",
-   "home_score": 105.0,
-   "away_score": 120.0,
-   "start_time_utc": "2026-11-05T00:12:00Z"
-  },
-  "91df86557819598ca270ba35410cfcfa": {
-   "sport": "basketball_nba",
-   "home_team": "Detroit Pistons",
-   "away_team": "Philadelphia 76ers",
-   "home_score": 106.0,
-   "away_score": 112.0,
-   "start_time_utc": "2026-11-05T00:13:00Z"
-  },
-  "1cb12166c3eda270d40cc65b9b34459a": {
-   "sport": "basketball_nba",
-   "home_team": "Boston Celtics",
-   "away_team": "Milwaukee Bucks",
-   "home_score": 109.0,
-   "away_score": 102.0,
-   "start_time_utc": "2026-11-05T00:40:00Z"
-  },
-  "6b33f8632d4dd100cba8453db82213fa": {
-   "sport": "basketball_nba",
-   "home_team": "Brooklyn Nets",
-   "away_team": "Charlotte Hornets",
-   "home_score": 114.0,
-   "away_score": 104.0,
-   "start_time_utc": "2026-11-05T00:40:00Z"
-  },
-  "87d2b814c3f0d3691e9cebbf2de76295": {
-   "sport": "basketball_nba",
-   "home_team": "New York Knicks",
-   "away_team": "Chicago Bulls",
-   "home_score": 135.0,
-   "away_score": 105.0,
-   "start_time_utc": "2026-11-05T00:41:34Z"
-  },
-  "38fdb396939e8aabebd93cb509618927": {
-   "sport": "basketball_nba",
-   "home_team": "Oklahoma City Thunder",
-   "away_team": "Cleveland Cavaliers",
-   "home_score": 124.0,
-   "away_score": 116.0,
-   "start_time_utc": "2026-11-05T01:11:00Z"
-  },
-  "0b5966b7b96eb844618eea8f215a0c71": {
-   "sport": "basketball_nba",
-   "home_team": "New Orleans Pelicans",
-   "away_team": "Utah Jazz",
-   "home_score": 120.0,
-   "away_score": 113.0,
-   "start_time_utc": "2026-11-05T01:11:00Z"
-  },
-  "3469f522ffcacb13f88e6cd297adc110": {
-   "sport": "basketball_nba",
-   "home_team": "Memphis Grizzlies",
-   "away_team": "Indiana Pacers",
-   "home_score": 103.0,
-   "away_score": 107.0,
-   "start_time_utc": "2026-11-05T01:13:00Z"
-  },
-  "b2557f74f4d7675ed3b76a4a064e0bc9": {
-   "sport": "basketball_nba",
-   "home_team": "Houston Rockets",
-   "away_team": "Minnesota Timberwolves",
-   "home_score": 107.0,
-   "away_score": 117.0,
-   "start_time_utc": "2026-11-05T01:40:00Z"
-  },
-  "d3d91c40111aca301d41c9cdb9d64608": {
-   "sport": "basketball_nba",
-   "home_team": "Phoenix Suns",
-   "away_team": "Portland Trail Blazers",
-   "home_score": 119.0,
-   "away_score": 132.0,
-   "start_time_utc": "2026-11-05T02:10:00Z"
-  },
-  "50bdc20ea9ea3c88d4bfa261b9b2307e": {
-   "sport": "basketball_nba",
-   "home_team": "Denver Nuggets",
-   "away_team": "Toronto Raptors",
-   "home_score": 128.0,
-   "away_score": 109.0,
-   "start_time_utc": "2026-11-05T02:12:00Z"
-  },
   "6b25f3932db93d4c5ad7658def2645bf": {
    "sport": "basketball_nba",
    "home_team": "San Antonio Spurs",
@@ -199,22 +23,6 @@
    "home_score": 116.0,
    "away_score": 117.0,
    "start_time_utc": "2026-11-05T03:41:00Z"
-  },
-  "bc22bdc8d7cca6b3695672a8ebf84456": {
-   "sport": "icehockey_nhl",
-   "home_team": "Florida Panthers",
-   "away_team": "Chicago Blackhawks",
-   "home_score": 5.0,
-   "away_score": 3.0,
-   "start_time_utc": "2026-11-05T00:38:54Z"
-  },
-  "1a1782b9fde64acd952ea9fd3aff7d83": {
-   "sport": "icehockey_nhl",
-   "home_team": "Buffalo Sabres",
-   "away_team": "Ottawa Senators",
-   "home_score": 1.0,
-   "away_score": 2.0,
-   "start_time_utc": "2026-11-05T00:45:18Z"
   },
   "7cc07a9c5a886203f238a3fe0b83dfd1": {
    "sport": "icehockey_nhl",
@@ -3884,6 +3692,150 @@
    "away_score": 124.0,
    "start_time_utc": "2026-12-03T03:40:00+00:00",
    "source": "espn"
+  },
+  "06e52a676b516186989e3b181a37c8a7": {
+   "sport": "americanfootball_nfl",
+   "home_team": "Los Angeles Rams",
+   "away_team": "Kansas City Chiefs",
+   "home_score": 10.0,
+   "away_score": 17.0,
+   "start_time_utc": "2026-12-04T01:15:00+00:00",
+   "source": "espn"
+  },
+  "74a492badcfb5a143c15071563f351b9": {
+   "sport": "icehockey_nhl",
+   "home_team": "Carolina Hurricanes",
+   "away_team": "Columbus Blue Jackets",
+   "home_score": 2.0,
+   "away_score": 3.0,
+   "start_time_utc": "2026-12-04T00:10:00+00:00",
+   "source": "espn"
+  },
+  "57b5563dd51547861c24c8e51ee66c8e": {
+   "sport": "icehockey_nhl",
+   "home_team": "Detroit Red Wings",
+   "away_team": "Colorado Avalanche",
+   "home_score": 0.0,
+   "away_score": 4.0,
+   "start_time_utc": "2026-12-04T00:10:00+00:00",
+   "source": "espn"
+  },
+  "235055b9975e567062ba6e5a554560c6": {
+   "sport": "icehockey_nhl",
+   "home_team": "Toronto Maple Leafs",
+   "away_team": "Florida Panthers",
+   "home_score": 1.0,
+   "away_score": 2.0,
+   "start_time_utc": "2026-12-04T00:10:00+00:00",
+   "source": "espn"
+  },
+  "0375b6f5d1e52ad15dad40ecb78c8fa1": {
+   "sport": "icehockey_nhl",
+   "home_team": "Ottawa Senators",
+   "away_team": "New Jersey Devils",
+   "home_score": 1.0,
+   "away_score": 5.0,
+   "start_time_utc": "2026-12-04T00:10:00+00:00",
+   "source": "espn"
+  },
+  "08840057371e7c21d1357486985e47c3": {
+   "sport": "icehockey_nhl",
+   "home_team": "New York Rangers",
+   "away_team": "San Jose Sharks",
+   "home_score": 10.0,
+   "away_score": 3.0,
+   "start_time_utc": "2026-12-04T00:10:00+00:00",
+   "source": "espn"
+  },
+  "b0d35d8982ac56723695d78784afab02": {
+   "sport": "icehockey_nhl",
+   "home_team": "Philadelphia Flyers",
+   "away_team": "New York Islanders",
+   "home_score": 2.0,
+   "away_score": 3.0,
+   "start_time_utc": "2026-12-04T00:40:00+00:00",
+   "source": "espn"
+  },
+  "8710b631f69438db26a552b01d05929e": {
+   "sport": "basketball_nba",
+   "home_team": "Miami Heat",
+   "away_team": "Washington Wizards",
+   "home_score": 125.0,
+   "away_score": 121.0,
+   "start_time_utc": "2026-12-04T00:40:00+00:00",
+   "source": "espn"
+  },
+  "b41e3393a8af7e5ec563d7c3022020ad": {
+   "sport": "icehockey_nhl",
+   "home_team": "Calgary Flames",
+   "away_team": "Buffalo Sabres",
+   "home_score": 0.0,
+   "away_score": 4.0,
+   "start_time_utc": "2026-12-04T01:10:00+00:00",
+   "source": "espn"
+  },
+  "3c9c12dd09fa11bfd64e53f0d52dcb58": {
+   "sport": "icehockey_nhl",
+   "home_team": "Nashville Predators",
+   "away_team": "Chicago Blackhawks",
+   "home_score": 6.0,
+   "away_score": 0.0,
+   "start_time_utc": "2026-12-04T01:10:00+00:00",
+   "source": "espn"
+  },
+  "dd28115fbbeed2d203efbb2758f54bbe": {
+   "sport": "icehockey_nhl",
+   "home_team": "Edmonton Oilers",
+   "away_team": "Washington Capitals",
+   "home_score": 4.0,
+   "away_score": 2.0,
+   "start_time_utc": "2026-12-04T01:10:00+00:00",
+   "source": "espn"
+  },
+  "3501807d08043d51846c1b0560635af4": {
+   "sport": "basketball_nba",
+   "home_team": "Chicago Bulls",
+   "away_team": "Cleveland Cavaliers",
+   "home_score": 104.0,
+   "away_score": 116.0,
+   "start_time_utc": "2026-12-04T01:10:00+00:00",
+   "source": "espn"
+  },
+  "f4c392afa60ccead6063cc2a8f466541": {
+   "sport": "icehockey_nhl",
+   "home_team": "Seattle Kraken",
+   "away_team": "Dallas Stars",
+   "home_score": 4.0,
+   "away_score": 3.0,
+   "start_time_utc": "2026-12-04T03:10:00+00:00",
+   "source": "espn"
+  },
+  "be46d52cc91b6cd762b10638d00b664e": {
+   "sport": "icehockey_nhl",
+   "home_team": "Los Angeles Kings",
+   "away_team": "Minnesota Wild",
+   "home_score": 3.0,
+   "away_score": 5.0,
+   "start_time_utc": "2026-12-04T03:10:00+00:00",
+   "source": "espn"
+  },
+  "886cd34ea2a2246465c928c58db9bf31": {
+   "sport": "icehockey_nhl",
+   "home_team": "Vegas Golden Knights",
+   "away_team": "Utah Mammoth",
+   "home_score": 6.0,
+   "away_score": 1.0,
+   "start_time_utc": "2026-12-04T03:10:00+00:00",
+   "source": "espn"
+  },
+  "c2d0bca6e7481862bbe33b6af92850ed": {
+   "sport": "basketball_nba",
+   "home_team": "Portland Trail Blazers",
+   "away_team": "Utah Jazz",
+   "home_score": 118.0,
+   "away_score": 109.0,
+   "start_time_utc": "2026-12-04T03:10:00+00:00",
+   "source": "espn"
   }
  },
  "awaiting": {
@@ -3914,12 +3866,6 @@
    "start_time_utc": "2026-12-26T03:40:00+00:00",
    "home_team": "Golden State Warriors",
    "away_team": "Denver Nuggets"
-  },
-  "06e52a676b516186989e3b181a37c8a7": {
-   "sport": "americanfootball_nfl",
-   "start_time_utc": "2026-12-04T01:15:00+00:00",
-   "home_team": "Los Angeles Rams",
-   "away_team": "Kansas City Chiefs"
   },
   "c94419ba8fb818fc36a5b21b526aab75": {
    "sport": "americanfootball_nfl",
@@ -4113,96 +4059,6 @@
    "home_team": "Jacksonville Jaguars",
    "away_team": "Pittsburgh Steelers"
   },
-  "74a492badcfb5a143c15071563f351b9": {
-   "sport": "icehockey_nhl",
-   "start_time_utc": "2026-12-04T00:10:00+00:00",
-   "home_team": "Carolina Hurricanes",
-   "away_team": "Columbus Blue Jackets"
-  },
-  "57b5563dd51547861c24c8e51ee66c8e": {
-   "sport": "icehockey_nhl",
-   "start_time_utc": "2026-12-04T00:10:00+00:00",
-   "home_team": "Detroit Red Wings",
-   "away_team": "Colorado Avalanche"
-  },
-  "235055b9975e567062ba6e5a554560c6": {
-   "sport": "icehockey_nhl",
-   "start_time_utc": "2026-12-04T00:10:00+00:00",
-   "home_team": "Toronto Maple Leafs",
-   "away_team": "Florida Panthers"
-  },
-  "0375b6f5d1e52ad15dad40ecb78c8fa1": {
-   "sport": "icehockey_nhl",
-   "start_time_utc": "2026-12-04T00:10:00+00:00",
-   "home_team": "Ottawa Senators",
-   "away_team": "New Jersey Devils"
-  },
-  "08840057371e7c21d1357486985e47c3": {
-   "sport": "icehockey_nhl",
-   "start_time_utc": "2026-12-04T00:10:00+00:00",
-   "home_team": "New York Rangers",
-   "away_team": "San Jose Sharks"
-  },
-  "b0d35d8982ac56723695d78784afab02": {
-   "sport": "icehockey_nhl",
-   "start_time_utc": "2026-12-04T00:40:00+00:00",
-   "home_team": "Philadelphia Flyers",
-   "away_team": "New York Islanders"
-  },
-  "8710b631f69438db26a552b01d05929e": {
-   "sport": "basketball_nba",
-   "start_time_utc": "2026-12-04T00:40:00+00:00",
-   "home_team": "Miami Heat",
-   "away_team": "Washington Wizards"
-  },
-  "b41e3393a8af7e5ec563d7c3022020ad": {
-   "sport": "icehockey_nhl",
-   "start_time_utc": "2026-12-04T01:10:00+00:00",
-   "home_team": "Calgary Flames",
-   "away_team": "Buffalo Sabres"
-  },
-  "3c9c12dd09fa11bfd64e53f0d52dcb58": {
-   "sport": "icehockey_nhl",
-   "start_time_utc": "2026-12-04T01:10:00+00:00",
-   "home_team": "Nashville Predators",
-   "away_team": "Chicago Blackhawks"
-  },
-  "dd28115fbbeed2d203efbb2758f54bbe": {
-   "sport": "icehockey_nhl",
-   "start_time_utc": "2026-12-04T01:10:00+00:00",
-   "home_team": "Edmonton Oilers",
-   "away_team": "Washington Capitals"
-  },
-  "3501807d08043d51846c1b0560635af4": {
-   "sport": "basketball_nba",
-   "start_time_utc": "2026-12-04T01:10:00+00:00",
-   "home_team": "Chicago Bulls",
-   "away_team": "Cleveland Cavaliers"
-  },
-  "f4c392afa60ccead6063cc2a8f466541": {
-   "sport": "icehockey_nhl",
-   "start_time_utc": "2026-12-04T03:10:00+00:00",
-   "home_team": "Seattle Kraken",
-   "away_team": "Dallas Stars"
-  },
-  "be46d52cc91b6cd762b10638d00b664e": {
-   "sport": "icehockey_nhl",
-   "start_time_utc": "2026-12-04T03:10:00+00:00",
-   "home_team": "Los Angeles Kings",
-   "away_team": "Minnesota Wild"
-  },
-  "886cd34ea2a2246465c928c58db9bf31": {
-   "sport": "icehockey_nhl",
-   "start_time_utc": "2026-12-04T03:10:00+00:00",
-   "home_team": "Vegas Golden Knights",
-   "away_team": "Utah Mammoth"
-  },
-  "c2d0bca6e7481862bbe33b6af92850ed": {
-   "sport": "basketball_nba",
-   "start_time_utc": "2026-12-04T03:10:00+00:00",
-   "home_team": "Portland Trail Blazers",
-   "away_team": "Utah Jazz"
-  },
   "218a62ec819ad6431dd5dc200d9159ff": {
    "sport": "icehockey_nhl",
    "start_time_utc": "2026-12-05T00:10:00+00:00",
@@ -4226,6 +4082,90 @@
    "start_time_utc": "2026-12-05T03:10:00+00:00",
    "home_team": "Anaheim Ducks",
    "away_team": "Seattle Kraken"
+  },
+  "52ae2e941683c481406b9de58cd3baa3": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-05T18:10:00+00:00",
+   "home_team": "Boston Bruins",
+   "away_team": "Detroit Red Wings"
+  },
+  "7ddbb0a2ef1564cbfd54e9ce2e535aab": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-05T18:10:00+00:00",
+   "home_team": "Montr\u00e9al Canadiens",
+   "away_team": "Florida Panthers"
+  },
+  "6c174497d0013941d3e252f8a10d9ddf": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-05T19:10:00+00:00",
+   "home_team": "Nashville Predators",
+   "away_team": "Columbus Blue Jackets"
+  },
+  "e801bea2525f49ff468786f9e634ef23": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-05T20:10:00+00:00",
+   "home_team": "Pittsburgh Penguins",
+   "away_team": "New Jersey Devils"
+  },
+  "67ab241d8f91e2f712554f3b544ebd0b": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-05T20:40:00+00:00",
+   "home_team": "Calgary Flames",
+   "away_team": "Washington Capitals"
+  },
+  "b1ae067c63404367702432053e877779": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-06T00:00:00+00:00",
+   "home_team": "Ottawa Senators",
+   "away_team": "Tampa Bay Lightning"
+  },
+  "61e8f0aa571c9388ce40cbe7af43b54b": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-06T00:10:00+00:00",
+   "home_team": "Carolina Hurricanes",
+   "away_team": "Toronto Maple Leafs"
+  },
+  "6d3f9778321f30aca5cbf1682c7967f5": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-06T00:10:00+00:00",
+   "home_team": "New York Rangers",
+   "away_team": "Colorado Avalanche"
+  },
+  "04739240b7624d53dc2a21983d7f536b": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-06T00:10:00+00:00",
+   "home_team": "Vegas Golden Knights",
+   "away_team": "Winnipeg Jets"
+  },
+  "445739ead4aa8b65c0b90c9f6d47b0c6": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-06T01:10:00+00:00",
+   "home_team": "Minnesota Wild",
+   "away_team": "Philadelphia Flyers"
+  },
+  "1b08f39f06abe1bee984e48e7724214d": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-06T03:10:00+00:00",
+   "home_team": "Vancouver Canucks",
+   "away_team": "Dallas Stars"
+  },
+  "4c584428a1d2fa3d88888188f308bf85": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-06T03:10:00+00:00",
+   "home_team": "Los Angeles Kings",
+   "away_team": "Utah Mammoth"
+  },
+  "028e5ee425462599c489905e1781f155": {
+   "sport": "basketball_nba",
+   "start_time_utc": "2026-12-06T20:40:00+00:00",
+   "home_team": "Houston Rockets",
+   "away_team": "Phoenix Suns"
+  },
+  "4e4abcf8e47129e452d8e536f709a7bb": {
+   "sport": "basketball_nba",
+   "start_time_utc": "2026-12-07T00:10:00+00:00",
+   "home_team": "Oklahoma City Thunder",
+   "away_team": "Los Angeles Lakers"
   }
  }
 }
