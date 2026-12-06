@@ -1,62 +1,40 @@
 {
- "generated_at": "2026-12-05T02:24:21.349105+00:00",
- "arbs": [
+ "generated_at": "2026-12-06T01:38:17.197333+00:00",
+ "arbs": [],
+ "middles": [
   {
-   "event_id": "1b08f39f06abe1bee984e48e7724214d",
-   "sport": "icehockey_nhl",
-   "home_team": "Vancouver Canucks",
-   "away_team": "Dallas Stars",
-   "start_time_utc": "2026-12-06T03:10:00+00:00",
-   "kind": "arb",
-   "market": "spreads",
-   "line": 1.5,
-   "profit_pct": 0.0112,
+   "event_id": "a0f9e8fe2bf16915a30b5f5033b2a519",
+   "sport": "basketball_nba",
+   "home_team": "Cleveland Cavaliers",
+   "away_team": "Orlando Magic",
+   "start_time_utc": "2026-12-06T23:10:00+00:00",
+   "kind": "middle",
+   "market": "totals",
+   "window": [
+    221.5,
+    223.5
+   ],
+   "if_hits": 180.19,
+   "if_misses": -10.71,
+   "land_chance": 0.06,
+   "ev": 0.74,
    "total_stake": 200,
    "legs": [
     {
-     "book": "Bovada",
-     "label": "Dallas Stars -1.5",
-     "price": -130,
-     "point": -1.5,
-     "stake": 114.31
+     "book": "FanDuel",
+     "label": "Over 221.5",
+     "price": -112,
+     "point": 221.5,
+     "stake": 100
     },
     {
-     "book": "DraftKings",
-     "label": "Vancouver Canucks +1.5",
-     "price": 136,
-     "point": 1.5,
-     "stake": 85.69
-    }
-   ]
-  },
-  {
-   "event_id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
-   "sport": "americanfootball_nfl",
-   "home_team": "Seattle Seahawks",
-   "away_team": "New York Giants",
-   "start_time_utc": "2026-12-13T21:25:00+00:00",
-   "kind": "arb",
-   "market": "spreads",
-   "line": -7.0,
-   "profit_pct": 0.0046,
-   "total_stake": 200,
-   "legs": [
-    {
-     "book": "DraftKings",
-     "label": "New York Giants +7",
-     "price": -108,
-     "point": 7.0,
-     "stake": 104.32
-    },
-    {
-     "book": "LowVig.ag",
-     "label": "Seattle Seahawks -7",
-     "price": 110,
-     "point": -7.0,
-     "stake": 95.68
+     "book": "BetRivers",
+     "label": "Under 223.5",
+     "price": -110,
+     "point": 223.5,
+     "stake": 100
     }
    ]
   }
- ],
- "middles": []
+ ]
 }

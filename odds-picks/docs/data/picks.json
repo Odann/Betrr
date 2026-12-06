@@ -1,73 +1,14 @@
 {
- "generated_at": "2026-12-05T02:24:21.349105+00:00",
+ "generated_at": "2026-12-06T01:38:17.197333+00:00",
  "sports_checked": [
   "icehockey_nhl",
   "basketball_nba",
   "americanfootball_nfl"
  ],
  "off_season": [],
- "credits_remaining": 464,
+ "credits_remaining": 455,
  "credits_used_this_run": 9,
  "notes": [],
  "stake": 10,
- "picks": [
-  {
-   "id": "1b08f39f06abe1bee984e48e7724214d|spreads|home",
-   "event_id": "1b08f39f06abe1bee984e48e7724214d",
-   "sport": "icehockey_nhl",
-   "market": "spreads",
-   "market_label": "Spread",
-   "side": "home",
-   "point": 1.5,
-   "pick": "Vancouver Canucks +1.5",
-   "home_team": "Vancouver Canucks",
-   "away_team": "Dallas Stars",
-   "start_time_utc": "2026-12-06T03:10:00+00:00",
-   "odds": 136,
-   "sportsbook": "DraftKings",
-   "fair_win_prob": 0.44,
-   "expected_value": 0.0385,
-   "kelly": 0.0071,
-   "books": 5,
-   "line_movement": null,
-   "confidence": 44,
-   "rating": "Low",
-   "reasons": [
-    {
-     "type": "value",
-     "text": "3.9% better than the market's fair price"
-    }
-   ],
-   "three_way": false
-  },
-  {
-   "id": "f5ab9d8455daf9e2a6c4c443fe0cd19f|spreads|home",
-   "event_id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
-   "sport": "americanfootball_nfl",
-   "market": "spreads",
-   "market_label": "Spread",
-   "side": "home",
-   "point": -7.0,
-   "pick": "Seattle Seahawks -7",
-   "home_team": "Seattle Seahawks",
-   "away_team": "New York Giants",
-   "start_time_utc": "2026-12-13T21:25:00+00:00",
-   "odds": 110,
-   "sportsbook": "LowVig.ag",
-   "fair_win_prob": 0.4873,
-   "expected_value": 0.0233,
-   "kelly": 0.0053,
-   "books": 6,
-   "line_movement": 0.0,
-   "confidence": 38,
-   "rating": "Low",
-   "reasons": [
-    {
-     "type": "value",
-     "text": "2.3% better than the market's fair price"
-    }
-   ],
-   "three_way": false
-  }
- ]
+ "picks": []
 }
