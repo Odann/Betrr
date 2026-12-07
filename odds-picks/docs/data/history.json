@@ -934,8 +934,15 @@
    ],
    "three_way": false,
    "logged_at": "2026-12-05T02:24:21.349105+00:00",
-   "result": null,
-   "profit": null
+   "result": "loss",
+   "profit": -10,
+   "close": {
+    "fair": 0.4291,
+    "odds": 125,
+    "point": 1.5
+   },
+   "clv": 0.0127,
+   "final_score": "Dallas Stars 5, Vancouver Canucks 2"
   }
  ]
 }
