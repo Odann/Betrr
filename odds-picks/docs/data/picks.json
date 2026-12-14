@@ -1,14 +1,135 @@
 {
- "generated_at": "2026-12-13T08:30:39.522591+00:00",
+ "generated_at": "2026-12-14T08:58:07.565968+00:00",
  "sports_checked": [
   "icehockey_nhl",
   "basketball_nba",
   "americanfootball_nfl"
  ],
  "off_season": [],
- "credits_remaining": 392,
+ "credits_remaining": 383,
  "credits_used_this_run": 9,
  "notes": [],
  "stake": 10,
- "picks": []
+ "picks": [
+  {
+   "id": "29211b6e78461220a2833184233f70e5|h2h|away",
+   "event_id": "29211b6e78461220a2833184233f70e5",
+   "sport": "americanfootball_nfl",
+   "market": "h2h",
+   "market_label": "Moneyline",
+   "side": "away",
+   "point": null,
+   "pick": "Jacksonville Jaguars",
+   "home_team": "Houston Texans",
+   "away_team": "Jacksonville Jaguars",
+   "start_time_utc": "2026-12-20T18:00:00+00:00",
+   "odds": -127,
+   "sportsbook": "BetRivers",
+   "fair_win_prob": 0.5789,
+   "expected_value": 0.0347,
+   "kelly": 0.011,
+   "books": 7,
+   "line_movement": 0.0595,
+   "confidence": 62,
+   "rating": "Medium",
+   "reasons": [
+    {
+     "type": "value",
+     "text": "3.5% better than the market's fair price"
+    },
+    {
+     "type": "move",
+     "text": "Fair chance up 5.9% since the last update"
+    }
+   ],
+   "three_way": false
+  },
+  {
+   "id": "77396e9d565860fbfd05779028223a8a|h2h|away",
+   "event_id": "77396e9d565860fbfd05779028223a8a",
+   "sport": "americanfootball_nfl",
+   "market": "h2h",
+   "market_label": "Moneyline",
+   "side": "away",
+   "point": null,
+   "pick": "Dallas Cowboys",
+   "home_team": "Los Angeles Rams",
+   "away_team": "Dallas Cowboys",
+   "start_time_utc": "2026-12-20T21:25:00+00:00",
+   "odds": 210,
+   "sportsbook": "BetRivers",
+   "fair_win_prob": 0.3234,
+   "expected_value": 0.0026,
+   "kelly": 0.0003,
+   "books": 8,
+   "line_movement": 0.0409,
+   "confidence": 47,
+   "rating": "Medium",
+   "reasons": [
+    {
+     "type": "move",
+     "text": "Fair chance up 4.1% since the last update"
+    }
+   ],
+   "three_way": false
+  },
+  {
+   "id": "171aba127aaad3dcbe32a02fc194eb32|h2h|away",
+   "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+   "sport": "americanfootball_nfl",
+   "market": "h2h",
+   "market_label": "Moneyline",
+   "side": "away",
+   "point": null,
+   "pick": "Seattle Seahawks",
+   "home_team": "Philadelphia Eagles",
+   "away_team": "Seattle Seahawks",
+   "start_time_utc": "2026-12-19T22:00:00+00:00",
+   "odds": -435,
+   "sportsbook": "BetRivers",
+   "fair_win_prob": 0.8138,
+   "expected_value": 0.0008,
+   "kelly": 0.001,
+   "books": 8,
+   "line_movement": 0.0313,
+   "confidence": 46,
+   "rating": "Medium",
+   "reasons": [
+    {
+     "type": "move",
+     "text": "Fair chance up 3.1% since the last update"
+    }
+   ],
+   "three_way": false
+  },
+  {
+   "id": "b2759105c27a25289ea1938f290c50fd|spreads|away",
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "sport": "americanfootball_nfl",
+   "market": "spreads",
+   "market_label": "Spread",
+   "side": "away",
+   "point": 10.5,
+   "pick": "New England Patriots +10.5",
+   "home_team": "Kansas City Chiefs",
+   "away_team": "New England Patriots",
+   "start_time_utc": "2026-12-22T01:15:00+00:00",
+   "odds": 110,
+   "sportsbook": "LowVig.ag",
+   "fair_win_prob": 0.4861,
+   "expected_value": 0.0208,
+   "kelly": 0.0047,
+   "books": 5,
+   "line_movement": null,
+   "confidence": 34,
+   "rating": "Low",
+   "reasons": [
+    {
+     "type": "value",
+     "text": "2.1% better than the market's fair price"
+    }
+   ],
+   "three_way": false
+  }
+ ]
 }

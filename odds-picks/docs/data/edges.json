@@ -1,5 +1,34 @@
 {
- "generated_at": "2026-12-13T08:30:39.522591+00:00",
- "arbs": [],
+ "generated_at": "2026-12-14T08:58:07.565968+00:00",
+ "arbs": [
+  {
+   "event_id": "29211b6e78461220a2833184233f70e5",
+   "sport": "americanfootball_nfl",
+   "home_team": "Houston Texans",
+   "away_team": "Jacksonville Jaguars",
+   "start_time_utc": "2026-12-20T18:00:00+00:00",
+   "kind": "arb",
+   "market": "h2h",
+   "line": null,
+   "profit_pct": 0.0134,
+   "total_stake": 200,
+   "legs": [
+    {
+     "book": "BetRivers",
+     "label": "Jacksonville Jaguars",
+     "price": -127,
+     "point": null,
+     "stake": 113.39
+    },
+    {
+     "book": "FanDuel",
+     "label": "Houston Texans",
+     "price": 134,
+     "point": null,
+     "stake": 86.61
+    }
+   ]
+  }
+ ],
  "middles": []
 }
