@@ -1,5 +1,34 @@
 {
- "generated_at": "2026-12-16T09:10:36.153066+00:00",
- "arbs": [],
+ "generated_at": "2026-12-17T01:23:59.246474+00:00",
+ "arbs": [
+  {
+   "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+   "sport": "americanfootball_nfl",
+   "home_team": "Philadelphia Eagles",
+   "away_team": "Seattle Seahawks",
+   "start_time_utc": "2026-12-19T22:00:00+00:00",
+   "kind": "arb",
+   "market": "h2h",
+   "line": null,
+   "profit_pct": 0.002,
+   "total_stake": 200,
+   "legs": [
+    {
+     "book": "BetUS",
+     "label": "Seattle Seahawks",
+     "price": -600,
+     "point": null,
+     "stake": 171.77
+    },
+    {
+     "book": "FanDuel",
+     "label": "Philadelphia Eagles",
+     "price": 610,
+     "point": null,
+     "stake": 28.23
+    }
+   ]
+  }
+ ],
  "middles": []
 }

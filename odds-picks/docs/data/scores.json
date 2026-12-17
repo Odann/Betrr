@@ -1,23 +1,5 @@
 {
  "finals": {
-  "35e3bdff558b5d1506251e814986f164": {
-   "sport": "americanfootball_nfl",
-   "home_team": "Baltimore Ravens",
-   "away_team": "Los Angeles Chargers",
-   "home_score": 20.0,
-   "away_score": 23.0,
-   "start_time_utc": "2026-11-17T01:15:00+00:00",
-   "source": "espn"
-  },
-  "2ef747b5f529d07b71843f1b5240eb38": {
-   "sport": "icehockey_nhl",
-   "home_team": "New York Rangers",
-   "away_team": "Montr\u00e9al Canadiens",
-   "home_score": 3.0,
-   "away_score": 1.0,
-   "start_time_utc": "2026-11-17T00:30:00+00:00",
-   "source": "espn"
-  },
   "f5973475196770206d4e81300ca54634": {
    "sport": "icehockey_nhl",
    "home_team": "Utah Mammoth",
@@ -4193,6 +4175,54 @@
    "start_time_utc": "2026-12-29T01:15:00+00:00",
    "home_team": "Detroit Lions",
    "away_team": "New York Giants"
+  },
+  "3b3e455113b3bc8dc82fb33d50601d10": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-18T00:00:00+00:00",
+   "home_team": "Tampa Bay Lightning",
+   "away_team": "Calgary Flames"
+  },
+  "bda63b60d7d323a16cece54a23287ede": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-18T00:10:00+00:00",
+   "home_team": "Boston Bruins",
+   "away_team": "St Louis Blues"
+  },
+  "f36d84cfb242735cb3fb2b8cdf3befea": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-18T00:10:00+00:00",
+   "home_team": "Columbus Blue Jackets",
+   "away_team": "Seattle Kraken"
+  },
+  "1ff4f5e390985f6c07a0829fa5ff616e": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-18T00:10:00+00:00",
+   "home_team": "Washington Capitals",
+   "away_team": "Detroit Red Wings"
+  },
+  "9f389d3b654443ab556f79e892f6ae37": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-18T00:10:00+00:00",
+   "home_team": "Pittsburgh Penguins",
+   "away_team": "Los Angeles Kings"
+  },
+  "c6153628c4406ad7018a23bf1708dc15": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-18T00:40:00+00:00",
+   "home_team": "New Jersey Devils",
+   "away_team": "Toronto Maple Leafs"
+  },
+  "3c423eb32849c807946625f1a425c92f": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-18T01:10:00+00:00",
+   "home_team": "Edmonton Oilers",
+   "away_team": "Dallas Stars"
+  },
+  "3bf64a67ae15fbffa53486b06dcd0ffc": {
+   "sport": "icehockey_nhl",
+   "start_time_utc": "2026-12-18T02:10:00+00:00",
+   "home_team": "Utah Mammoth",
+   "away_team": "Carolina Hurricanes"
   }
  }
 }
