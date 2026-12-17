@@ -1,73 +1,14 @@
 {
- "generated_at": "2026-12-17T01:23:59.246474+00:00",
+ "generated_at": "2026-12-17T23:33:49.278102+00:00",
  "sports_checked": [
   "icehockey_nhl",
   "basketball_nba",
   "americanfootball_nfl"
  ],
  "off_season": [],
- "credits_remaining": 356,
+ "credits_remaining": 347,
  "credits_used_this_run": 9,
  "notes": [],
  "stake": 10,
- "picks": [
-  {
-   "id": "171aba127aaad3dcbe32a02fc194eb32|h2h|home",
-   "event_id": "171aba127aaad3dcbe32a02fc194eb32",
-   "sport": "americanfootball_nfl",
-   "market": "h2h",
-   "market_label": "Moneyline",
-   "side": "home",
-   "point": null,
-   "pick": "Philadelphia Eagles",
-   "home_team": "Philadelphia Eagles",
-   "away_team": "Seattle Seahawks",
-   "start_time_utc": "2026-12-19T22:00:00+00:00",
-   "odds": 610,
-   "sportsbook": "FanDuel",
-   "fair_win_prob": 0.1534,
-   "expected_value": 0.089,
-   "kelly": 0.0037,
-   "books": 9,
-   "line_movement": 0.0035,
-   "confidence": 80,
-   "rating": "High",
-   "reasons": [
-    {
-     "type": "value",
-     "text": "8.9% better than the market's fair price"
-    }
-   ],
-   "three_way": false
-  },
-  {
-   "id": "99719df35bc2efdcc72096f865ed8841|h2h|away",
-   "event_id": "99719df35bc2efdcc72096f865ed8841",
-   "sport": "americanfootball_nfl",
-   "market": "h2h",
-   "market_label": "Moneyline",
-   "side": "away",
-   "point": null,
-   "pick": "Miami Dolphins",
-   "home_team": "Green Bay Packers",
-   "away_team": "Miami Dolphins",
-   "start_time_utc": "2026-12-20T18:00:00+00:00",
-   "odds": 810,
-   "sportsbook": "FanDuel",
-   "fair_win_prob": 0.1141,
-   "expected_value": 0.038,
-   "kelly": 0.0012,
-   "books": 9,
-   "line_movement": -0.0015,
-   "confidence": 55,
-   "rating": "Medium",
-   "reasons": [
-    {
-     "type": "value",
-     "text": "3.8% better than the market's fair price"
-    }
-   ],
-   "three_way": false
-  }
- ]
+ "picks": []
 }
