@@ -1,103 +1,62 @@
 {
- "generated_at": "2026-12-17T23:33:49.278102+00:00",
+ "generated_at": "2026-12-18T23:36:35.755572+00:00",
  "arbs": [
   {
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
    "sport": "americanfootball_nfl",
-   "home_team": "Miami Dolphins",
-   "away_team": "Los Angeles Chargers",
-   "start_time_utc": "2026-12-27T18:00:00+00:00",
+   "home_team": "Kansas City Chiefs",
+   "away_team": "New England Patriots",
+   "start_time_utc": "2026-12-22T01:15:00+00:00",
    "kind": "arb",
-   "market": "spreads",
-   "line": 3.5,
-   "profit_pct": 0.0024,
-   "total_stake": 200,
-   "legs": [
-    {
-     "book": "DraftKings",
-     "label": "Los Angeles Chargers -3.5",
-     "price": -104,
-     "point": -3.5,
-     "stake": 102.21
-    },
-    {
-     "book": "LowVig.ag",
-     "label": "Miami Dolphins +3.5",
-     "price": 105,
-     "point": 3.5,
-     "stake": 97.79
-    }
-   ]
-  }
- ],
- "middles": [
-  {
-   "event_id": "a62f407f6e1208dcff81d624346911e9",
-   "sport": "basketball_nba",
-   "home_team": "Charlotte Hornets",
-   "away_team": "Oklahoma City Thunder",
-   "start_time_utc": "2026-12-19T00:10:00+00:00",
-   "kind": "middle",
-   "market": "totals",
-   "window": [
-    211.5,
-    213.5
-   ],
-   "if_hits": 180.19,
-   "if_misses": -10.71,
-   "land_chance": 0.06,
-   "ev": 0.74,
-   "total_stake": 200,
-   "legs": [
-    {
-     "book": "BetOnline.ag",
-     "label": "Over 211.5",
-     "price": -110,
-     "point": 211.5,
-     "stake": 100
-    },
-    {
-     "book": "BetMGM",
-     "label": "Under 213.5",
-     "price": -112,
-     "point": 213.5,
-     "stake": 100
-    }
-   ]
-  },
-  {
-   "event_id": "99a611bb567a29c81d1817f281674209",
-   "sport": "basketball_nba",
-   "home_team": "Detroit Pistons",
-   "away_team": "Cleveland Cavaliers",
-   "start_time_utc": "2026-12-19T00:40:00+00:00",
-   "kind": "middle",
-   "market": "totals",
-   "window": [
-    221.5,
-    223.5
-   ],
-   "if_hits": 184.37,
-   "if_misses": -9.09,
-   "land_chance": 0.06,
-   "ev": 2.52,
+   "market": "h2h",
+   "line": null,
+   "profit_pct": 0.0054,
    "total_stake": 200,
    "legs": [
     {
      "book": "FanDuel",
-     "label": "Over 221.5",
-     "price": -110,
-     "point": 221.5,
-     "stake": 100
+     "label": "New England Patriots",
+     "price": 520,
+     "point": null,
+     "stake": 32.43
     },
     {
-     "book": "LowVig.ag",
-     "label": "Under 223.5",
-     "price": -107,
-     "point": 223.5,
-     "stake": 100
+     "book": "BetRivers",
+     "label": "Kansas City Chiefs",
+     "price": -500,
+     "point": null,
+     "stake": 167.57
+    }
+   ]
+  },
+  {
+   "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+   "sport": "americanfootball_nfl",
+   "home_team": "Philadelphia Eagles",
+   "away_team": "Seattle Seahawks",
+   "start_time_utc": "2026-12-19T22:00:00+00:00",
+   "kind": "arb",
+   "market": "h2h",
+   "line": null,
+   "profit_pct": 0.0046,
+   "total_stake": 200,
+   "legs": [
+    {
+     "book": "Bovada",
+     "label": "Seattle Seahawks",
+     "price": -550,
+     "point": null,
+     "stake": 170.01
+    },
+    {
+     "book": "FanDuel",
+     "label": "Philadelphia Eagles",
+     "price": 570,
+     "point": null,
+     "stake": 29.99
     }
    ]
   }
- ]
+ ],
+ "middles": []
 }
