@@ -1049,7 +1049,13 @@
    "three_way": false,
    "logged_at": "2026-12-14T08:58:07.565968+00:00",
    "result": null,
-   "profit": null
+   "profit": null,
+   "close": {
+    "fair": 0.851,
+    "odds": -550,
+    "point": null
+   },
+   "clv": 0.0466
   },
   {
    "id": "b2759105c27a25289ea1938f290c50fd|spreads|away",
@@ -1113,7 +1119,13 @@
    "three_way": false,
    "logged_at": "2026-12-17T01:23:59.246474+00:00",
    "result": null,
-   "profit": null
+   "profit": null,
+   "close": {
+    "fair": 0.149,
+    "odds": 570,
+    "point": null
+   },
+   "clv": 0.0579
   },
   {
    "id": "99719df35bc2efdcc72096f865ed8841|h2h|away",
@@ -1144,6 +1156,38 @@
    ],
    "three_way": false,
    "logged_at": "2026-12-17T01:23:59.246474+00:00",
+   "result": null,
+   "profit": null
+  },
+  {
+   "id": "8cd25497e7db938f5eb7557c5a4bcb10|h2h|home",
+   "event_id": "8cd25497e7db938f5eb7557c5a4bcb10",
+   "sport": "icehockey_nhl",
+   "market": "h2h",
+   "market_label": "Moneyline",
+   "side": "home",
+   "point": null,
+   "pick": "Washington Capitals",
+   "home_team": "Washington Capitals",
+   "away_team": "St Louis Blues",
+   "start_time_utc": "2026-12-20T00:10:00+00:00",
+   "odds": -177,
+   "sportsbook": "BetRivers",
+   "fair_win_prob": 0.6431,
+   "expected_value": 0.0065,
+   "kelly": 0.0028,
+   "books": 9,
+   "line_movement": 0.0364,
+   "confidence": 49,
+   "rating": "Medium",
+   "reasons": [
+    {
+     "type": "move",
+     "text": "Fair chance up 3.6% since the last update"
+    }
+   ],
+   "three_way": false,
+   "logged_at": "2026-12-19T22:57:40.554019+00:00",
    "result": null,
    "profit": null
   }
