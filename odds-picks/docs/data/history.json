@@ -984,8 +984,15 @@
    ],
    "three_way": false,
    "logged_at": "2026-12-14T08:58:07.565968+00:00",
-   "result": null,
-   "profit": null
+   "result": "win",
+   "profit": 7.87,
+   "close": {
+    "fair": 0.3479,
+    "odds": 177,
+    "point": null
+   },
+   "clv": -0.3782,
+   "final_score": "Jacksonville Jaguars 16, Houston Texans 10"
   },
   {
    "id": "77396e9d565860fbfd05779028223a8a|h2h|away",
@@ -1017,7 +1024,13 @@
    "three_way": false,
    "logged_at": "2026-12-14T08:58:07.565968+00:00",
    "result": null,
-   "profit": null
+   "profit": null,
+   "close": {
+    "fair": 0.352,
+    "odds": 176,
+    "point": null
+   },
+   "clv": 0.0912
   },
   {
    "id": "171aba127aaad3dcbe32a02fc194eb32|h2h|away",
@@ -1048,14 +1061,15 @@
    ],
    "three_way": false,
    "logged_at": "2026-12-14T08:58:07.565968+00:00",
-   "result": null,
-   "profit": null,
+   "result": "win",
+   "profit": 2.3,
    "close": {
     "fair": 0.851,
     "odds": -550,
     "point": null
    },
-   "clv": 0.0466
+   "clv": 0.0466,
+   "final_score": "Seattle Seahawks 25, Philadelphia Eagles 17"
   },
   {
    "id": "b2759105c27a25289ea1938f290c50fd|spreads|away",
@@ -1118,14 +1132,15 @@
    ],
    "three_way": false,
    "logged_at": "2026-12-17T01:23:59.246474+00:00",
-   "result": null,
-   "profit": null,
+   "result": "loss",
+   "profit": -10,
    "close": {
     "fair": 0.149,
     "odds": 570,
     "point": null
    },
-   "clv": 0.0579
+   "clv": 0.0579,
+   "final_score": "Seattle Seahawks 25, Philadelphia Eagles 17"
   },
   {
    "id": "99719df35bc2efdcc72096f865ed8841|h2h|away",
@@ -1156,8 +1171,15 @@
    ],
    "three_way": false,
    "logged_at": "2026-12-17T01:23:59.246474+00:00",
-   "result": null,
-   "profit": null
+   "result": "loss",
+   "profit": -10,
+   "close": {
+    "fair": 0.1169,
+    "odds": 810,
+    "point": null
+   },
+   "clv": 0.0638,
+   "final_score": "Miami Dolphins 7, Green Bay Packers 28"
   },
   {
    "id": "8cd25497e7db938f5eb7557c5a4bcb10|h2h|home",
@@ -1188,6 +1210,77 @@
    ],
    "three_way": false,
    "logged_at": "2026-12-19T22:57:40.554019+00:00",
+   "result": "loss",
+   "profit": -10,
+   "close": {
+    "fair": 0.6431,
+    "odds": -177,
+    "point": null
+   },
+   "clv": 0.0064,
+   "final_score": "St Louis Blues 5, Washington Capitals 2"
+  },
+  {
+   "id": "b1721a91fff98ad0e9ea93c9efdff72e|h2h|away",
+   "event_id": "b1721a91fff98ad0e9ea93c9efdff72e",
+   "sport": "basketball_nba",
+   "market": "h2h",
+   "market_label": "Moneyline",
+   "side": "away",
+   "point": null,
+   "pick": "Golden State Warriors",
+   "home_team": "Milwaukee Bucks",
+   "away_team": "Golden State Warriors",
+   "start_time_utc": "2026-12-21T01:10:00+00:00",
+   "odds": -160,
+   "sportsbook": "BetUS",
+   "fair_win_prob": 0.6329,
+   "expected_value": 0.0285,
+   "kelly": 0.0114,
+   "books": 9,
+   "line_movement": null,
+   "confidence": 46,
+   "rating": "Medium",
+   "reasons": [
+    {
+     "type": "value",
+     "text": "2.9% better than the market's fair price"
+    }
+   ],
+   "three_way": false,
+   "logged_at": "2026-12-20T23:25:07.299464+00:00",
+   "result": null,
+   "profit": null
+  },
+  {
+   "id": "f619028bc3348673fa24593a827e1b4f|h2h|away",
+   "event_id": "f619028bc3348673fa24593a827e1b4f",
+   "sport": "basketball_nba",
+   "market": "h2h",
+   "market_label": "Moneyline",
+   "side": "away",
+   "point": null,
+   "pick": "Oklahoma City Thunder",
+   "home_team": "Atlanta Hawks",
+   "away_team": "Oklahoma City Thunder",
+   "start_time_utc": "2026-12-21T00:10:00+00:00",
+   "odds": 105,
+   "sportsbook": "BetMGM",
+   "fair_win_prob": 0.5003,
+   "expected_value": 0.0256,
+   "kelly": 0.0061,
+   "books": 9,
+   "line_movement": null,
+   "confidence": 46,
+   "rating": "Medium",
+   "reasons": [
+    {
+     "type": "value",
+     "text": "2.6% better than the market's fair price"
+    }
+   ],
+   "three_way": false,
+   "logged_at": "2026-12-20T23:25:07.299464+00:00",
    "result": null,
    "profit": null
   }
