@@ -1023,14 +1023,15 @@
    ],
    "three_way": false,
    "logged_at": "2026-12-14T08:58:07.565968+00:00",
-   "result": null,
-   "profit": null,
+   "result": "loss",
+   "profit": -10,
    "close": {
     "fair": 0.352,
     "odds": 176,
     "point": null
    },
-   "clv": 0.0912
+   "clv": 0.0912,
+   "final_score": "Dallas Cowboys 23, Los Angeles Rams 30"
   },
   {
    "id": "171aba127aaad3dcbe32a02fc194eb32|h2h|away",
@@ -1101,7 +1102,13 @@
    "three_way": false,
    "logged_at": "2026-12-14T08:58:07.565968+00:00",
    "result": null,
-   "profit": null
+   "profit": null,
+   "close": {
+    "fair": 0.4964,
+    "odds": 100,
+    "point": 10.5
+   },
+   "clv": 0.0424
   },
   {
    "id": "171aba127aaad3dcbe32a02fc194eb32|h2h|home",
@@ -1249,8 +1256,15 @@
    ],
    "three_way": false,
    "logged_at": "2026-12-20T23:25:07.299464+00:00",
-   "result": null,
-   "profit": null
+   "result": "win",
+   "profit": 6.25,
+   "close": {
+    "fair": 0.6329,
+    "odds": -160,
+    "point": null
+   },
+   "clv": 0.0285,
+   "final_score": "Golden State Warriors 116, Milwaukee Bucks 101"
   },
   {
    "id": "f619028bc3348673fa24593a827e1b4f|h2h|away",
@@ -1281,8 +1295,15 @@
    ],
    "three_way": false,
    "logged_at": "2026-12-20T23:25:07.299464+00:00",
-   "result": null,
-   "profit": null
+   "result": "win",
+   "profit": 10.5,
+   "close": {
+    "fair": 0.5003,
+    "odds": 105,
+    "point": null
+   },
+   "clv": 0.0256,
+   "final_score": "Oklahoma City Thunder 120, Atlanta Hawks 110"
   }
  ]
 }
