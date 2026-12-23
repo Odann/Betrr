@@ -1,5 +1,74 @@
 {
- "generated_at": "2026-12-22T02:03:44.007983+00:00",
+ "generated_at": "2026-12-23T00:23:55.093487+00:00",
  "arbs": [],
- "middles": []
+ "middles": [
+  {
+   "event_id": "69f628aec5d6e8c8d01f3ed078188c6e",
+   "sport": "basketball_nba",
+   "home_team": "Boston Celtics",
+   "away_team": "Portland Trail Blazers",
+   "start_time_utc": "2026-12-24T00:40:00+00:00",
+   "kind": "middle",
+   "market": "totals",
+   "window": [
+    216.5,
+    218.5
+   ],
+   "if_hits": 181.82,
+   "if_misses": -9.09,
+   "land_chance": 0.06,
+   "ev": 2.36,
+   "total_stake": 200,
+   "legs": [
+    {
+     "book": "BetRivers",
+     "label": "Over 216.5",
+     "price": -110,
+     "point": 216.5,
+     "stake": 100
+    },
+    {
+     "book": "FanDuel",
+     "label": "Under 218.5",
+     "price": -110,
+     "point": 218.5,
+     "stake": 100
+    }
+   ]
+  },
+  {
+   "event_id": "d60e7fc0690e4dff121a086395e24de4",
+   "sport": "basketball_nba",
+   "home_team": "Boston Celtics",
+   "away_team": "Miami Heat",
+   "start_time_utc": "2026-12-25T19:30:00+00:00",
+   "kind": "middle",
+   "market": "totals",
+   "window": [
+    226.5,
+    228.5
+   ],
+   "if_hits": 180.19,
+   "if_misses": -10.71,
+   "land_chance": 0.06,
+   "ev": 0.74,
+   "total_stake": 200,
+   "legs": [
+    {
+     "book": "DraftKings",
+     "label": "Over 226.5",
+     "price": -110,
+     "point": 226.5,
+     "stake": 100
+    },
+    {
+     "book": "BetRivers",
+     "label": "Under 228.5",
+     "price": -112,
+     "point": 228.5,
+     "stake": 100
+    }
+   ]
+  }
+ ]
 }

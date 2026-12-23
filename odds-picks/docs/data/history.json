@@ -1101,14 +1101,15 @@
    ],
    "three_way": false,
    "logged_at": "2026-12-14T08:58:07.565968+00:00",
-   "result": null,
-   "profit": null,
+   "result": "win",
+   "profit": 11.0,
    "close": {
     "fair": 0.4964,
     "odds": 100,
     "point": 10.5
    },
-   "clv": 0.0424
+   "clv": 0.0424,
+   "final_score": "New England Patriots 23, Kansas City Chiefs 20"
   },
   {
    "id": "171aba127aaad3dcbe32a02fc194eb32|h2h|home",
